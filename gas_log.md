@@ -2603,3 +2603,4 @@
 | 2026-12-28 06:23 UTC | Base: 0.006 gwei | ETH: N/A gwei |
 | 2026-12-28 17:00 UTC | Base: 0.0061 gwei | ETH: N/A gwei |
 | 2026-12-29 00:51 UTC | Base: 0.006 gwei | ETH: N/A gwei |
+| 2026-12-29 07:46 UTC | Base: 0.006 gwei | ETH: N/A gwei |
