@@ -2619,3 +2619,4 @@
 | 2027-01-01 19:07 UTC | Base: 0.006 gwei | ETH: N/A gwei |
 | 2027-01-02 00:38 UTC | Base: 0.006 gwei | ETH: N/A gwei |
 | 2027-01-02 07:04 UTC | Base: 0.006 gwei | ETH: N/A gwei |
+| 2027-01-02 14:24 UTC | Base: 0.006 gwei | ETH: N/A gwei |
